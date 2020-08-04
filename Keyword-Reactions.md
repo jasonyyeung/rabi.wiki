@@ -12,7 +12,7 @@ Rabi Bot will send a message response if a user message contains a keyword. Keyw
 
 * :rabi: - ravi, rabi _(only triggered if not part of a command)_
 * :arabi: - mlravi, ml ravi, ml rabi, mlrabi, aravi, arabi, a.rabi, a.ravi
-* :rabi::arabi: - double ravi, double rabi, rabis, ravis _(triggers if both :rabi: and :arabi: would've been triggered_
+* :rabi::arabi: - double ravi, double rabi, rabis, ravis _(triggers if both :rabi: and :arabi: would've been triggered)_
 
 ### Image Response:
 
