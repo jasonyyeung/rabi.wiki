@@ -2,19 +2,19 @@ Rabi Bot will send a message response if a user message contains a keyword. Keyw
 
 **Message Responses:**
 
-"fucking ssb users" - ssb, seaside bellona
-"fucking arby users" - avild, avildred, a. vildred, a. vild, a.vildred, a.vild, arby
-"fucking basar users" - basar
-"fucking dcorvus users" - dark corvus, dcorvus, d corvus
-"i love gw" - gw, gvg, guild war, guildwar, guild wars, guildwars
+* "fucking ssb users" - ssb, seaside bellona
+* "fucking arby users" - avild, avildred, a. vildred, a. vild, a.vildred, a.vild, arby
+* "fucking basar users" - basar
+* "fucking dcorvus users" - dark corvus, dcorvus, d corvus
+* "i love gw" - gw, gvg, guild war, guildwar, guild wars, guildwars
 
 **Emote Responses:**
 
-:rabi: - ravi, rabi _(only triggered if not part of a command)_
-:arabi: - mlravi, ml ravi, ml rabi, mlrabi, aravi, arabi, a.rabi, a.ravi
-:rabi::arabi: - double ravi, double rabi, rabis, ravis _(triggers if both :rabi: and :arabi: would've been triggered_
+* :rabi: - ravi, rabi _(only triggered if not part of a command)_
+* :arabi: - mlravi, ml ravi, ml rabi, mlrabi, aravi, arabi, a.rabi, a.ravi
+* :rabi::arabi: - double ravi, double rabi, rabis, ravis _(triggers if both :rabi: and :arabi: would've been triggered_
 
 **Image Response:**
 
 ![+15](https://saucer.s-ul.eu/yGF94EzV.jpg)
-- "+15"
+* "+15"
