@@ -1,4 +1,4 @@
-Rabi Bot will send a message response if a user message contains a keyword. Keywords are not case-sensitive and must be separated with spaces (eg. "arabi" will trigger a response while "arabic" will not). This feature is the sole reason why I will never show this bot to an employer.
+Rabi Bot will send a message response if a user message contains a keyword. Keywords are not case-sensitive but must be separated with spaces (eg. "arabi" will trigger a response while "arabic" will not). This feature is the sole reason why I will never show this bot to an employer.
 
 ### Message Responses:
 
